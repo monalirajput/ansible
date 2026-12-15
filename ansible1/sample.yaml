@@ -2,11 +2,7 @@
 - name: My first playbook
   hosts: all
 
-  vars:
-    animal: "cat"
-
-  vars_files:
-    - var.txt
+  
   prompt:
     - name: "Enter your favorite animal"
       prompt: "What is your favorite animal?"
