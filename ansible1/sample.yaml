@@ -1,5 +1,7 @@
+
 - name: My first playbook
   hosts: all
+
   vars:
     animal: "cat"
 
@@ -7,15 +9,17 @@
     - name: Print hello world
       debug:
         msg: "Hello World"
+
     - name: Print animal name
       debug:
         msg: "{{ animal }}"
+
     - name: Print animal2 name
       debug:
         msg: "{{ animal }}"
+
     - name: Print animal3 name
+      vars:
+        animal: "dog"
       debug:
         msg: "{{ animal }}"
-        vars:
-          animal: "dog"    
-
