@@ -3,8 +3,11 @@
   hosts: all
 
   vars_prompt:
-    - name: "animal"
+    - name: animal
       prompt: "Please enter your favorite animal:"
+
+  vars:
+    animal2: "Cat"
 
   tasks:
     - name: Print hello world
@@ -23,4 +26,4 @@
       debug:
         msg: "{{ animal3 }}"
       vars:
-        animal: "Dog"
+        animal3: "Dog"
