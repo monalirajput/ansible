@@ -1,9 +1,9 @@
-
 - name: My first playbook
   hosts: all
-
   vars:
     animal: "cat"
+  vars_files:
+    - var.txt 
 
   tasks:
     - name: Print hello world
