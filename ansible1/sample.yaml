@@ -3,9 +3,9 @@
   hosts: all
 
   
-  prompt:
-    - name: "Enter your favorite animal"
-      prompt: "What is your favorite animal?"
+  vars_prompt:
+    - name: "animal"
+      prompt: "Please enter your favorite animal:"
       
         
 
