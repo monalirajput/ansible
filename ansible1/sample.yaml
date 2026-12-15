@@ -1,10 +1,16 @@
--name: my first playbook
- hosts:all
+- name: My first playbook
+  hosts: all
+  vars:
+    animal: "cat"
+
   tasks:
-    - name: print hello world
+    - name: Print hello world
       debug:
         msg: "Hello World"
-    - name: print animal name
+    - name: Print animal name
       debug:
-        msg: "cat"
-        
+        msg: "{{ animal }}"
+    - name: Print animal name
+      debug:
+        msg: "{{ animal }}"
+
