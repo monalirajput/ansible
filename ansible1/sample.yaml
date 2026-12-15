@@ -10,10 +10,10 @@
     - name: Print animal name
       debug:
         msg: "{{ animal }}"
-    - name: Print animal name
+    - name: Print animal2 name
       debug:
         msg: "{{ animal }}"
-    - name: Print animal name
+    - name: Print animal3 name
       debug:
         msg: "{{ animal }}"
         vars:
