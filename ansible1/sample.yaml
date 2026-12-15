@@ -1,9 +1,17 @@
+
 - name: My first playbook
   hosts: all
+
   vars:
     animal: "cat"
+
   vars_files:
-    - var.txt 
+    - var.txt
+  prompt:
+    - name: "Enter your favorite animal"
+      prompt: "What is your favorite animal?"
+      
+        
 
   tasks:
     - name: Print hello world
@@ -16,10 +24,8 @@
 
     - name: Print animal2 name
       debug:
-        msg: "{{ animal }}"
+        msg: "{{ animal2 }}"
 
     - name: Print animal3 name
-      vars:
-        animal: "dog"
       debug:
-        msg: "{{ animal }}"
+        msg: "{{ animal3 }}"
