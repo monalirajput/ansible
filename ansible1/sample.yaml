@@ -5,6 +5,7 @@
   vars_prompt:
     - name: animal
       prompt: "Please enter your favorite animal:"
+      private: no
 
   vars:
     animal2: "Cat"
