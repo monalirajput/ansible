@@ -33,4 +33,4 @@
       register: data
     - name: Print the registered data
       debug:
-        msg: "{{ data }}"
+        msg: "{{ data.stdout }}"
