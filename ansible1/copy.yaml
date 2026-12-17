@@ -14,14 +14,13 @@
 
    
     
-- name: Add multiple lines in a file
-  blockinfile:
-    path: /var/www/html/index.html
-    block: |
-      <h1>This is a simple</h1>
-      <h1>Welcome to my website</h1>
-      <h1>This is a sample paragraph</h1>
-
+    - name: Add multiple lines in HTML file
+      blockinfile:
+        path: /var/www/html/index.html
+        block: |
+          <h1>This is a simple</h1>
+          <h1>Welcome to my website</h1>
+          <h1>This is a sample paragraph</h1>
  
 
     
