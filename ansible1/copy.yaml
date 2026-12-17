@@ -9,11 +9,16 @@
       copy:
         src: index.html
         dest: /var/www/html/index.html
+      tags:
+        - copytask1  
 
     - name: Add line in index.html
       lineinfile:
         path: /var/www/html/index.html
         line: "<h1>This is a simple webpage.</h1>"
+      tags:
+        - lineinfile2
+          
 
     - name: Add multiple lines in HTML file
       blockinfile:
@@ -23,6 +28,8 @@
           <h1>This is a simple</h1>
           <h1>Welcome to my website</h1>
           <h1>This is a sample paragraph</h1>
+        tags:
+          - blockinfile3  
 
     - name: Start apache2 service
       systemd:
