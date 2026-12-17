@@ -1,5 +1,6 @@
 - name: playbook for installation
   hosts: all
+  become: true
   tasks:
     - name: Install httpd
       apt:
