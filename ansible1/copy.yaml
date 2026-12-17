@@ -10,11 +10,24 @@
       lineinfile:
         path: /var/www/html/index.html
         line: "<h1>This is a simple webpage.</h1>"
-        
-    - name: start apache2 service
-      systemd:
-        name: apache2
-        state: restarted
-        enabled: yes
-      when: ansible_os_family == "Debian"
+
+
+   
     
+- name: Add multiple lines in a file
+  blockinfile:
+    path: /var/www/html/index.html
+    block: |
+      <h1>This is a simple</h1>
+      <h1>Welcome to my website</h1>
+      <h1>This is a sample paragraph</h1>
+
+ 
+
+    
+- name: Start apache2 service
+  systemd:
+    name: apache2
+    state: restarted
+    enabled: yes
+  when: ansible_os_family == "Debian"
