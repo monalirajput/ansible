@@ -3,6 +3,11 @@
   become: true
   tasks:
     - name: Install httpd
+      yum:
+        name: httpd
+        state: present
+
+    - name: Install apache2
       apt:
         name: apache2
         state: present
