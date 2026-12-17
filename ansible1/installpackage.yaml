@@ -6,12 +6,19 @@
       package:
         name: httpd
         state: present
-      when: ansible_os_family == "RedHat"  
+      ignore_errors: yes  
 
     - name: Install apache2
       package:
         name: apache2
         state: present
+      when: ansible_os_family == "Debian"
+    
+    - name: start apache2 service
+      systemd:
+        name: apache2
+        state: restarted
+        enabled: yes
       when: ansible_os_family == "Debian"
     
       
