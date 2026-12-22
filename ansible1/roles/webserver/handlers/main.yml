@@ -1,9 +1,11 @@
+
 #SPDX-License-Identifier: MIT-0
 ---
 # handlers file for webserver
-- name: Start apache2 service
+
+- name: start service
   systemd:
-      name: "{{ pkg }}"
-      state: restarted
-      enabled: yes
+    name: apache2
+    state: restarted
+    enabled: yes
   when: ansible_os_family == "Debian"
