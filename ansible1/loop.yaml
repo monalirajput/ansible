@@ -1,0 +1,30 @@
+- name: Install multiple packages and execute commands
+  hosts: all
+  become: yes
+
+  tasks:
+
+    - name: Print multiple data
+      debug:
+        msg: "{{ item }}"
+      loop:
+        - hello
+        - who
+        - are
+        - you
+
+    - name: Install multiple packages
+      package:
+        name: "{{ item }}"
+        state: present
+      loop:
+        - apache2
+        - curl
+        - vim
+
+    - name: Execute commands
+      shell: "{{ item }}"
+      loop:
+        - pwd
+        - hostname
+        - vim --version
